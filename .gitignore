@@ -1,0 +1,22 @@
+# Roblox Studio lock/backup files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl.bak
+*.rbxlx.bak
+
+# Local-only shortcut (machine-specific)
+*.lnk
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude / editor local settings
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
